@@ -10,8 +10,8 @@ npx commitlingo-skill update
 npx commitlingo-skill update --global
 ```
 
-The first package version remains `0.1.0`. After verification and pushing the
-release commit to GitHub, publish from that revision using `npm publish`.
+After verification and pushing the release commit to GitHub, publish from that
+revision using `npm publish`.
 Publishing is a separate action. An npm lookup returning E404 does not guarantee
 that a name is publishable: npm may reject it for similarity to an existing name.
 
