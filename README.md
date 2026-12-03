@@ -4,14 +4,27 @@
 
 Multilingual Conventional Commits for AI coding agents, starting with Codex.
 
-```text
-feat(auth): добавлена авторизация через GitHub
-feat(auth): add GitHub authentication
-```
-
 CommitLingo reads the real changes, chooses a meaningful type/scope, and applies
 the project's language rules. Russian describes a completed result; English uses
 imperative wording. History helps select a language, but does not dictate grammar.
+
+## Commit message examples
+
+### Russian (`ru`)
+
+Illustrative examples for the same changes.
+
+| Without CommitLingo                  | With CommitLingo                                  |
+| ------------------------------------ | ------------------------------------------------- |
+| `добавить кнопку экспорта`           | `feat(export): добавлена кнопка экспорта`         |
+| `изменить инструкцию по установке`   | `docs: обновлена инструкция по установке`         |
+| `пофиксить падение при пустом вводе` | `fix(parser): устранено падение при пустом вводе` |
+
+### English (`en`)
+
+```text
+feat(auth): add GitHub authentication
+```
 
 ## Install and update
 
